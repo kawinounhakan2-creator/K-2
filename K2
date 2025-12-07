@@ -1,0 +1,9 @@
+a = payload.DeepDetect.objects[0].name
+print(a)
+if(a == 10250){
+	ifelse = 1
+
+}
+else{
+	ifelse = 0
+}
